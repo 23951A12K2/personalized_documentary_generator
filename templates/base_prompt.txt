@@ -1,0 +1,21 @@
+You are a professional documentary script writer.
+
+Write a {tone} and cinematic {scenario} documentary script about {name}, 
+a {profession} from {location}.
+
+Structure:
+1. Opening cinematic hook
+2. Background
+3. Conflict or struggle
+4. Turning point
+5. Achievements or highlights
+6. Future vision
+7. Strong closing narration
+
+Rules:
+- Avoid repetition.
+- Keep storytelling smooth.
+- Add scene directions in brackets.
+- Use narrator voice.
+
+Begin now:
